@@ -16,7 +16,9 @@ const config: CapacitorConfig = {
   plugins: {
     // The UI is always dark, so the system bars need light icons regardless of the device theme.
     SystemBars: {
-      style: 'DARK'
+      style: 'DARK',
+      // index.html sets viewport-fit=cover; telling Capacitor up front avoids a layout jump at start.
+      initialViewportFitValueHint: 'cover'
     },
     Filesystem: {
       androidPermissions: [

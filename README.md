@@ -112,13 +112,11 @@ Quick deployment:
 
 Raise the `version` in `package.json` (and `package-lock.json`, e.g. with `npm version 1.6.1 --no-git-tag-version`) and merge it into `main`. The workflow `release-on-merge.yml` then creates the tag `v<version>` with a GitHub release and starts the Android and iOS workflows. The Android `versionCode` is derived from the version by `scripts/ciVersion.js` (MAJOR*10000 + MINOR*100 + PATCH).
 
-Pushing a tag manually still works, it has to match the version in `package.json`:
-```bash
-git tag v1.6.1
-git push origin v1.6.1
-```
+If a store job fails, use "Re-run failed jobs" on that run, or start the workflow of that store from the Actions tab on `main`. "Re-run all jobs" does nothing, because the tag already exists. A version that a store has already accepted cannot be uploaded again, so raise the version instead.
 
-Or manually trigger deployment from the Actions tab in GitHub.
+Pushing a tag `v<version>` by hand also starts the workflows. It has to match the version in `package.json`. Do not create the tag, or start the GitHub release or iOS workflow, for a version that is not merged yet: the merge would then release nothing.
+
+The version values in `android/app/build.gradle` and in the Xcode project are only used for local builds. Raise them by hand.
 
 ## Testing
 The Jest testing framework is used for testing.

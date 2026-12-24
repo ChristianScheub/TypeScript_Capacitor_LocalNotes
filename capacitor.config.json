@@ -7,7 +7,8 @@
   },
   "plugins": {
     "SystemBars": {
-      "style": "DARK"
+      "style": "DARK",
+      "initialViewportFitValueHint": "cover"
     },
     "Filesystem": {
       "androidPermissions": [
