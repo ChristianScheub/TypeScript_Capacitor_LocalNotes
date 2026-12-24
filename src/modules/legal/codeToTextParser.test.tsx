@@ -22,16 +22,16 @@ describe('CodeToTextParser Component', () => {
         render(<CodeToTextParser code={code} />);
         expect(screen.getByText(/Hello,/i)).toBeInTheDocument();
         expect(screen.getByText(/world/i)).toBeInTheDocument();
-        expect(screen.getByText(/world/i)).toHaveStyle('font-weight: bold');
+        expect(screen.getByText(/world/i)).toHaveStyle('font-weight: 700');
     });
 
     it('should handle string with multiple bold tags correctly', () => {
         const code = 'This is a <strong>test</strong> string with <strong>multiple</strong> bold tags.';
         render(<CodeToTextParser code={code} />);
         expect(screen.getByText(/This is a /i)).toBeInTheDocument();
-        expect(screen.getByText(/test/i)).toHaveStyle('font-weight: bold');
+        expect(screen.getByText(/test/i)).toHaveStyle('font-weight: 700');
         expect(screen.getByText(/ string with /i)).toBeInTheDocument();
-        expect(screen.getByText(/multiple/i)).toHaveStyle('font-weight: bold');
+        expect(screen.getByText(/multiple/i)).toHaveStyle('font-weight: 700');
         expect(screen.getByText(/ bold tags./i)).toBeInTheDocument();
     });
 
@@ -39,7 +39,7 @@ describe('CodeToTextParser Component', () => {
         const code = 'Text before bold <strong>bold text</strong>';
         render(<CodeToTextParser code={code} />);
         expect(screen.getByText(/Text before bold/i)).toBeInTheDocument();
-        expect(screen.getByText(/bold text/i)).toHaveStyle('font-weight: bold');
+        expect(screen.getByText(/bold text/i)).toHaveStyle('font-weight: 700');
     });
 
     it('should handle absence of text before bold tag correctly', () => {
@@ -47,7 +47,7 @@ describe('CodeToTextParser Component', () => {
         render(<CodeToTextParser code={code} />);
         const boldText = screen.getByText('bold text');
         expect(boldText).toBeInTheDocument();
-        expect(boldText).toHaveStyle('font-weight: bold');
+        expect(boldText).toHaveStyle('font-weight: 700');
         expect(screen.queryByText(/Text before bold/i)).toBeNull();
     });
 
@@ -56,7 +56,7 @@ describe('CodeToTextParser Component', () => {
         render(<CodeToTextParser code={code} />);
         expect(screen.getByText(/Hello,/i)).toBeInTheDocument();
         expect(screen.getByText(/world/i)).toBeInTheDocument();
-        expect(screen.getByText(/world/i)).toHaveStyle('font-weight: bold');
+        expect(screen.getByText(/world/i)).toHaveStyle('font-weight: 700');
         expect(screen.getByText(/React\!/i)).toBeInTheDocument();
     });
 });

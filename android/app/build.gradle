@@ -1,19 +1,21 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace "de.scheub.localNotes"
-    compileSdkVersion rootProject.ext.compileSdkVersion
+    namespace = "de.scheub.localNotes"
+    compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
         applicationId "de.scheub.localNotes"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 19
-        versionName "1.5.1"
+        // CI sets VERSION_CODE / VERSION_NAME from package.json (scripts/ciVersion.js);
+        // the fallbacks only apply to local builds.
+        versionCode = Integer.parseInt(System.getenv("VERSION_CODE") ?: "10600")
+        versionName = System.getenv("VERSION_NAME") ?: "1.6.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
              // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
-            ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+            ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
     buildTypes {

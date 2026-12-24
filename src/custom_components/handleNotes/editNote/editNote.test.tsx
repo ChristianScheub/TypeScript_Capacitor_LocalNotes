@@ -3,8 +3,8 @@ import { fireEvent } from "@testing-library/dom";
 import "@testing-library/jest-dom";
 import { renderHook } from "@testing-library/react";
 import getAllNotes from "../viewNote/getNotes";
-import { BrowserRouter as Router } from "react-router-dom";
-import { useLocation } from 'react-router-dom';
+import { BrowserRouter as Router } from "react-router";
+import { useLocation } from 'react-router';
 import EditNoteContainer from "./container-editNote";
 import { encryptAndStore, decryptFromStorage } from "../encryptionEngine";
 import { act } from "react";
@@ -13,8 +13,8 @@ import { useState, useEffect } from "react";
 const mockEncryptionKey = "some-encryption-key";
 
 const mockedNavigate = jest.fn();
-jest.mock("react-router-dom", () => ({
-  ...jest.requireActual("react-router-dom"),
+jest.mock("react-router", () => ({
+  ...jest.requireActual("react-router"),
   useParams: () => ({ noteId: "22" }),
   useNavigate: () => mockedNavigate,
 }));
@@ -58,8 +58,8 @@ describe("EditNote Component", () => {
   });
 
   it("renders with empty fields when no noteId is provided", async () => {
-    jest.mock("react-router-dom", () => ({
-      ...jest.requireActual("react-router-dom"),
+    jest.mock("react-router", () => ({
+      ...jest.requireActual("react-router"),
       useParams: () => ({}),
     }));
     localStorage.clear();
@@ -147,8 +147,8 @@ describe("EditNote Component", () => {
   };
 
   it("renders with empty fields and save button click", async () => {
-    jest.mock("react-router-dom", () => ({
-      ...jest.requireActual("react-router-dom"),
+    jest.mock("react-router", () => ({
+      ...jest.requireActual("react-router"),
       useParams: () => ({}),
     }));
     localStorage.clear();

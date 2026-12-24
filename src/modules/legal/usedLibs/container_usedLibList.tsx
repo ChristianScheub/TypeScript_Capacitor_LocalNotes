@@ -8,8 +8,6 @@ interface LicenseInfo {
     repository: string;
     publisher?: string;
     url?: string;
-    path: string;
-    licenseFile: string;
   }
   
   interface LicensesObject {

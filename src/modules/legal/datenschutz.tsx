@@ -2,7 +2,7 @@ import { Card } from "react-bootstrap";
 import { datenschutz_text } from "../app_configuration/app_texts";
 import CodeToTextParser from "./codeToTextParser";
 import NavBarContainer from "../../custom_components/notNotesRelated/navBar/container-navBar";
-import { useLocation } from "react-router-dom";
+import { useLocation } from "react-router";
 import React from "react";
 
 const Datenschutz: React.FC = () => {

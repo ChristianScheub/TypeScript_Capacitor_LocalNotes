@@ -1,34 +1,33 @@
 {
   "name": "local-notes",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "private": true,
   "dependencies": {
-    "@capacitor/android": "^7.4.3",
-    "@capacitor/app": "^7.1.0",
-    "@capacitor/cli": "^7.4.3",
-    "@capacitor/core": "^7.4.3",
-    "@capacitor/device": "^7.0.2",
-    "@capacitor/filesystem": "^7.1.4",
-    "@capacitor/ios": "^7.4.3",
-    "@capacitor/share": "^7.0.2",
-    "bootstrap": "^5.3.8",
-    "bootstrap-icons": "^1.13.1",
+    "@capacitor/android": "^8.7.2",
+    "@capacitor/app": "^8.1.3",
+    "@capacitor/cli": "^8.7.2",
+    "@capacitor/core": "^8.7.2",
+    "@capacitor/device": "^8.0.4",
+    "@capacitor/filesystem": "^8.1.7",
+    "@capacitor/ios": "^8.7.2",
+    "@capacitor/share": "^8.0.4",
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2",
     "capacitor-native-biometric": "^4.2.2",
     "crypto-js": "^4.2.0",
-    "i18next": "^25.6.0",
-    "i18next-browser-languagedetector": "^8.2.0",
-    "react": "^19.2.0",
+    "i18next": "^27.2.16",
+    "i18next-browser-languagedetector": "^8.3.2",
+    "react": "^19.3.1",
     "react-bootstrap": "^2.10.10",
-    "react-dom": "^19.2.0",
-    "react-i18next": "^16.0.1",
-    "react-icons": "^5.5.0",
-    "react-router": "^7.9.4",
-    "react-router-dom": "^7.9.4"
+    "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.4",
+    "react-icons": "^5.7.0",
+    "react-router": "^8.5.5"
   },
   "scripts": {
     "start": "vite",
     "dev": "vite",
-    "build": "./node_modules/.bin/license-checker --json --production --out src/modules/legal/usedLibs/licenses.json && vite build",
+    "build": "node scripts/generateLicenses.js && vite build",
     "preview": "vite preview",
     "test": "jest -i",
     "test:vitest": "vitest"
@@ -52,28 +51,43 @@
     ]
   },
   "devDependencies": {
-    "@testing-library/dom": "^10.4.1",
-    "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^16.3.0",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
     "@types/crypto-js": "^4.2.2",
     "@types/jest": "^30.0.0",
-    "@types/react": "^19.2.2",
-    "@types/react-dom": "^19.2.2",
-    "@vitejs/plugin-react": "^5.0.4",
-    "jest": "^30.2.0",
-    "jest-environment-jsdom": "^30.2.0",
-    "jsdom": "^27.0.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "jsdom": "^31.3.0",
     "license-checker": "^25.0.1",
-    "ts-jest": "^29.4.5",
-    "typescript": "^5.9.3",
-    "vite": "^7.1.9"
+    "ts-jest": "^29.4.15",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.6"
   },
   "overrides": {
-    "react-scripts": {
-      "typescript": "^5.9.3"
+    "capacitor-native-biometric": {
+      "@capacitor/core": "$@capacitor/core"
     },
-    "nth-check": "^2.1.1",
-    "postcss": "^8.4.31",
-    "svgo": "^3.0.0"
+    "jest-environment-jsdom": {
+      "jsdom": "$jsdom"
+    },
+    "@types/jsdom": "^30.0.0",
+    "@jest/reporters": {
+      "glob": "^15.0.10"
+    },
+    "jest-config": {
+      "glob": "^15.0.10"
+    },
+    "jest-runtime": {
+      "glob": "^15.0.10"
+    },
+    "test-exclude": {
+      "glob": "^15.0.10",
+      "minimatch": "^11.0.22"
+    }
   }
 }

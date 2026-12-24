@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { decryptFromStorage } from "../encryptionEngine";
-import { Location } from 'react-router-dom';
+import { Location } from 'react-router';
 
 interface Note {
   id: string;

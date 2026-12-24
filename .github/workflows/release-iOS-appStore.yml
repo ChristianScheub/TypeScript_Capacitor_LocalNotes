@@ -6,6 +6,7 @@ on:
     tags:
       - 'v*'
   workflow_dispatch:
+  workflow_call:   # started by release-on-merge.yml
 
 permissions:
   contents: write   # für GitHub-Release-Upload
@@ -30,16 +31,19 @@ jobs:
     steps:
       # ── 1. Source ────────────────────────────────────────────────────────────
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # ── 2. Web-Build ─────────────────────────────────────────────────────────
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: '24'
+
+      - name: Derive version (tag must match package.json)
+        run: node scripts/ciVersion.js
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci --ignore-scripts
 
       - name: Build web app
         run: npm run build
@@ -146,6 +150,8 @@ jobs:
             CODE_SIGN_IDENTITY="Apple Distribution" \
             PROVISIONING_PROFILE_SPECIFIER="${PROVISIONING_PROFILE_UUID}" \
             DEVELOPMENT_TEAM="${{ secrets.APPLE_TEAM_ID }}" \
+            MARKETING_VERSION="${VERSION_NAME}" \
+            CURRENT_PROJECT_VERSION="${IOS_BUILD_NUMBER}" \
             OTHER_CODE_SIGN_FLAGS="--keychain ${KEYCHAIN_PATH}" \
             archive
 
@@ -157,7 +163,7 @@ jobs:
             -archivePath "$RUNNER_TEMP/FireRechner.xcarchive" \
             -exportOptionsPlist "$RUNNER_TEMP/ExportOptions-export.plist" \
             -exportPath "$RUNNER_TEMP/export"
-          VERSION="${GITHUB_REF_NAME:-dev}"
+          VERSION="v${VERSION_NAME}"
           cp "$RUNNER_TEMP/export/App.ipa" "fireCalculator-${VERSION}.ipa"
           echo "IPA_PATH=fireCalculator-${VERSION}.ipa" >> "$GITHUB_ENV"
 
@@ -175,8 +181,9 @@ jobs:
 
       # ── 9. GitHub Release ────────────────────────────────────────────────────
       - name: Upload IPA to GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
+          tag_name: v${{ env.VERSION_NAME }}   # also works for workflow_call / manual runs
           generate_release_notes: false   # Android-Job schreibt die Notes
           files: ${{ env.IPA_PATH }}
 

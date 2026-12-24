@@ -1,1218 +1,881 @@
 {
-  "@babel/runtime@7.29.2": {
+  "@babel/runtime@7.29.20": {
     "licenses": "MIT",
     "repository": "https://github.com/babel/babel",
     "publisher": "The Babel Team",
-    "url": "https://babel.dev/team",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@babel/runtime",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@babel/runtime/LICENSE"
+    "url": "https://babel.dev/team"
   },
-  "@capacitor/android@7.6.2": {
+  "@capacitor/android@8.7.2": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/android",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/android/LICENSE"
+    "url": "https://ionic.io"
   },
-  "@capacitor/app@7.1.2": {
+  "@capacitor/app@8.1.3": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor-plugins",
     "publisher": "Ionic",
-    "email": "hi@ionicframework.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/app",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/app/LICENSE"
+    "email": "hi@ionicframework.com"
   },
-  "@capacitor/cli@7.6.2": {
+  "@capacitor/cli@8.7.2": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/cli",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/cli/LICENSE"
+    "url": "https://ionic.io"
   },
-  "@capacitor/core@3.9.0": {
+  "@capacitor/core@8.7.2": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/capacitor-native-biometric/node_modules/@capacitor/core",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/capacitor-native-biometric/node_modules/@capacitor/core/LICENSE"
+    "url": "https://ionic.io"
   },
-  "@capacitor/core@7.6.2": {
-    "licenses": "MIT",
-    "repository": "https://github.com/ionic-team/capacitor",
-    "publisher": "Ionic Team",
-    "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/core",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/core/LICENSE"
-  },
-  "@capacitor/device@7.0.5": {
+  "@capacitor/device@8.0.4": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor-plugins",
     "publisher": "Ionic",
-    "email": "hi@ionicframework.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/device",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/device/LICENSE"
+    "email": "hi@ionicframework.com"
   },
-  "@capacitor/filesystem@7.1.8": {
+  "@capacitor/filesystem@8.1.7": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor-filesystem",
-    "publisher": "Outsystems",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/filesystem",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/filesystem/LICENSE"
+    "publisher": "Outsystems"
   },
-  "@capacitor/ios@7.6.2": {
+  "@capacitor/ios@8.7.2": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/ios",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/ios/LICENSE"
+    "url": "https://ionic.io"
   },
-  "@capacitor/share@7.0.4": {
+  "@capacitor/share@8.0.4": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor-plugins",
     "publisher": "Ionic",
-    "email": "hi@ionicframework.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/share",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/share/LICENSE"
+    "email": "hi@ionicframework.com"
   },
   "@capacitor/synapse@1.0.4": {
-    "licenses": "ISC",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/synapse",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@capacitor/synapse/LICENSE.md"
+    "licenses": "ISC"
   },
-  "@internationalized/date@3.12.1": {
+  "@internationalized/date@3.12.4": {
     "licenses": "Apache-2.0",
-    "repository": "https://github.com/adobe/react-spectrum/tree/main/packages/@internationalized/date",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@internationalized/date",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@internationalized/date/LICENSE"
+    "repository": "https://github.com/adobe/react-spectrum/tree/main/packages/@internationalized/date"
   },
-  "@internationalized/number@3.6.6": {
+  "@internationalized/number@3.6.10": {
     "licenses": "Apache-2.0",
-    "repository": "https://github.com/adobe/react-spectrum",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@internationalized/number",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@internationalized/number/LICENSE"
+    "repository": "https://github.com/adobe/react-spectrum"
   },
-  "@internationalized/string@3.2.8": {
+  "@internationalized/string@3.2.10": {
     "licenses": "Apache-2.0",
-    "repository": "https://github.com/adobe/react-spectrum",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@internationalized/string",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@internationalized/string/LICENSE"
+    "repository": "https://github.com/adobe/react-spectrum"
   },
   "@ionic/cli-framework-output@2.2.8": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/ionic-cli",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionicframework.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/cli-framework-output",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/cli-framework-output/LICENSE"
+    "url": "https://ionicframework.com"
   },
   "@ionic/utils-array@2.1.6": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/ionic-cli",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-array",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-array/LICENSE"
+    "url": "https://ionic.io"
   },
   "@ionic/utils-fs@3.1.7": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/ionic-cli",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-fs",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-fs/LICENSE"
+    "url": "https://ionic.io"
   },
   "@ionic/utils-object@2.1.6": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/ionic-cli",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-object",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-object/LICENSE"
+    "url": "https://ionic.io"
   },
   "@ionic/utils-process@2.1.12": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/ionic-cli",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-process",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-process/LICENSE"
+    "url": "https://ionic.io"
   },
   "@ionic/utils-stream@3.1.7": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/ionic-cli",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-stream",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-stream/LICENSE"
+    "url": "https://ionic.io"
   },
   "@ionic/utils-subprocess@3.0.1": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/ionic-cli",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-subprocess",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-subprocess/LICENSE"
+    "url": "https://ionic.io"
   },
   "@ionic/utils-terminal@2.3.5": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/ionic-cli",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
-    "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-terminal",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-terminal/LICENSE"
+    "url": "https://ionic.io"
   },
-  "@isaacs/fs-minipass@4.0.1": {
-    "licenses": "ISC",
-    "repository": "https://github.com/npm/fs-minipass",
-    "publisher": "Isaac Z. Schlueter",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@isaacs/fs-minipass",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@isaacs/fs-minipass/LICENSE"
+  "@isaacs/nonrecursive-glob-match@1.1.10": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/nonrecursive-glob-match"
   },
   "@popperjs/core@2.11.8": {
     "licenses": "MIT",
     "repository": "https://github.com/popperjs/popper-core",
     "publisher": "Federico Zivolo",
-    "email": "federico.zivolo@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@popperjs/core",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@popperjs/core/LICENSE.md"
+    "email": "federico.zivolo@gmail.com"
   },
-  "@react-aria/ssr@3.10.0": {
+  "@react-aria/ssr@3.10.1": {
     "licenses": "Apache-2.0",
-    "repository": "https://github.com/adobe/react-spectrum",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@react-aria/ssr",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@react-aria/ssr/LICENSE"
+    "repository": "https://github.com/adobe/react-spectrum"
   },
-  "@react-types/shared@3.34.0": {
+  "@react-types/shared@3.37.1": {
     "licenses": "Apache-2.0",
-    "repository": "https://github.com/adobe/react-spectrum",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@react-types/shared",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@react-types/shared/LICENSE"
+    "repository": "https://github.com/adobe/react-spectrum"
+  },
+  "@remix-run/route-pattern@0.22.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/remix-run/remix"
   },
   "@restart/hooks@0.4.16": {
     "licenses": "MIT",
     "repository": "https://github.com/jquense/react-common-hooks",
     "publisher": "Jason Quense",
-    "email": "monastic.panic@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@restart/hooks",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@restart/hooks/LICENSE"
+    "email": "monastic.panic@gmail.com"
   },
   "@restart/hooks@0.5.1": {
     "licenses": "MIT",
     "repository": "https://github.com/jquense/react-common-hooks",
     "publisher": "Jason Quense",
-    "email": "monastic.panic@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@restart/ui/node_modules/@restart/hooks",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@restart/ui/node_modules/@restart/hooks/LICENSE"
+    "email": "monastic.panic@gmail.com"
   },
   "@restart/ui@1.9.4": {
     "licenses": "MIT",
     "repository": "https://github.com/react-restart/ui",
     "publisher": "Jason Quense",
-    "email": "monastic.panic@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@restart/ui",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@restart/ui/LICENSE"
+    "email": "monastic.panic@gmail.com"
   },
-  "@swc/helpers@0.5.21": {
+  "@swc/helpers@0.5.24": {
     "licenses": "Apache-2.0",
     "repository": "https://github.com/swc-project/swc",
     "publisher": "강동윤",
-    "email": "kdy1997.dev@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@swc/helpers",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@swc/helpers/LICENSE"
+    "email": "kdy1997.dev@gmail.com"
   },
   "@types/fs-extra@8.1.5": {
     "licenses": "MIT",
-    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/fs-extra",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/fs-extra/LICENSE"
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped"
   },
-  "@types/node@25.6.0": {
+  "@types/node@24.19.5": {
     "licenses": "MIT",
-    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/node",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/node/LICENSE"
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped"
   },
   "@types/prop-types@15.7.15": {
     "licenses": "MIT",
-    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/prop-types",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/prop-types/LICENSE"
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+  },
+  "@types/react-dom@19.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped"
   },
   "@types/react-transition-group@4.4.12": {
     "licenses": "MIT",
-    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/react-transition-group",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/react-transition-group/LICENSE"
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped"
   },
-  "@types/react@19.2.14": {
+  "@types/react@19.3.4": {
     "licenses": "MIT",
-    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/react",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/react/LICENSE"
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped"
   },
   "@types/slice-ansi@4.0.0": {
     "licenses": "MIT",
-    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/slice-ansi",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/slice-ansi/LICENSE"
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped"
   },
   "@types/warning@3.0.4": {
     "licenses": "MIT",
-    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/warning",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@types/warning/LICENSE"
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped"
   },
-  "@xmldom/xmldom@0.8.13": {
+  "@xmldom/xmldom@0.9.12": {
     "licenses": "MIT",
-    "repository": "https://github.com/xmldom/xmldom",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@xmldom/xmldom",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@xmldom/xmldom/LICENSE"
+    "repository": "https://github.com/xmldom/xmldom"
   },
   "ansi-regex@5.0.1": {
     "licenses": "MIT",
     "repository": "https://github.com/chalk/ansi-regex",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/ansi-regex",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/ansi-regex/license"
+    "url": "sindresorhus.com"
   },
   "ansi-styles@4.3.0": {
     "licenses": "MIT",
     "repository": "https://github.com/chalk/ansi-styles",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/ansi-styles",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/ansi-styles/license"
+    "url": "sindresorhus.com"
   },
   "aria-hidden@1.2.6": {
     "licenses": "MIT",
     "repository": "https://github.com/theKashey/aria-hidden",
     "publisher": "Anton Korzunov",
-    "email": "thekashey@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/aria-hidden",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/aria-hidden/LICENSE"
+    "email": "thekashey@gmail.com"
   },
   "astral-regex@2.0.0": {
     "licenses": "MIT",
     "repository": "https://github.com/kevva/astral-regex",
     "publisher": "Kevin Mårtensson",
     "email": "kevinmartensson@gmail.com",
-    "url": "github.com/kevva",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/astral-regex",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/astral-regex/license"
+    "url": "github.com/kevva"
   },
   "at-least-node@1.0.0": {
     "licenses": "ISC",
     "repository": "https://github.com/RyanZim/at-least-node",
     "publisher": "Ryan Zimmerman",
-    "email": "opensrc@ryanzim.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/at-least-node",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/at-least-node/LICENSE"
+    "email": "opensrc@ryanzim.com"
   },
   "balanced-match@4.0.4": {
     "licenses": "MIT",
-    "repository": "https://github.com/juliangruber/balanced-match",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/balanced-match",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/balanced-match/LICENSE.md"
+    "repository": "https://github.com/juliangruber/balanced-match"
   },
   "base64-js@1.5.1": {
     "licenses": "MIT",
     "repository": "https://github.com/beatgammit/base64-js",
     "publisher": "T. Jameson Little",
-    "email": "t.jameson.little@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/base64-js",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/base64-js/LICENSE"
+    "email": "t.jameson.little@gmail.com"
   },
   "big-integer@1.6.52": {
     "licenses": "Unlicense",
     "repository": "https://github.com/peterolson/BigInteger.js",
     "publisher": "Peter Olson",
-    "email": "peter.e.c.olson+npm@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/big-integer",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/big-integer/LICENSE"
+    "email": "peter.e.c.olson+npm@gmail.com"
   },
-  "bootstrap-icons@1.13.1": {
+  "bootstrap-icons@1.13.2": {
     "licenses": "MIT",
     "repository": "https://github.com/twbs/icons",
-    "publisher": "mdo",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/bootstrap-icons",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/bootstrap-icons/LICENSE"
+    "publisher": "mdo"
   },
-  "bootstrap@5.3.8": {
+  "bootstrap@5.3.9": {
     "licenses": "MIT",
     "repository": "https://github.com/twbs/bootstrap",
     "publisher": "The Bootstrap Authors",
-    "url": "https://github.com/twbs/bootstrap/graphs/contributors",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/bootstrap",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/bootstrap/LICENSE"
+    "url": "https://github.com/twbs/bootstrap/graphs/contributors"
+  },
+  "bplist-creator@0.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nearinfinity/node-bplist-creator",
+    "publisher": "Joe Ferner"
+  },
+  "bplist-parser@0.3.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nearinfinity/node-bplist-parser",
+    "publisher": "Joe Ferner",
+    "email": "joe.ferner@nearinfinity.com"
   },
   "bplist-parser@0.3.2": {
     "licenses": "MIT",
     "repository": "https://github.com/nearinfinity/node-bplist-parser",
     "publisher": "Joe Ferner",
-    "email": "joe.ferner@nearinfinity.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/bplist-parser",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/bplist-parser/README.md"
+    "email": "joe.ferner@nearinfinity.com"
   },
-  "brace-expansion@5.0.5": {
+  "brace-expansion@5.1.6": {
     "licenses": "MIT",
-    "repository": "https://github.com/juliangruber/brace-expansion",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/brace-expansion",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/brace-expansion/LICENSE"
+    "repository": "https://github.com/juliangruber/brace-expansion"
   },
   "buffer-crc32@0.2.13": {
     "licenses": "MIT",
     "repository": "https://github.com/brianloveswords/buffer-crc32",
     "publisher": "Brian J. Brennan",
-    "email": "brianloveswords@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/buffer-crc32",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/buffer-crc32/LICENSE"
+    "email": "brianloveswords@gmail.com"
   },
   "capacitor-native-biometric@4.2.2": {
     "licenses": "MIT",
     "repository": "https://github.com/epicshaggy/capacitor-native-biometric",
-    "publisher": "Jose Martinez",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/capacitor-native-biometric",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/capacitor-native-biometric/README.md"
-  },
-  "chownr@3.0.0": {
-    "licenses": "BlueOak-1.0.0",
-    "repository": "https://github.com/isaacs/chownr",
-    "publisher": "Isaac Z. Schlueter",
-    "email": "i@izs.me",
-    "url": "http://blog.izs.me/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/chownr",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/chownr/LICENSE.md"
+    "publisher": "Jose Martinez"
   },
   "classnames@2.5.1": {
     "licenses": "MIT",
     "repository": "https://github.com/JedWatson/classnames",
-    "publisher": "Jed Watson",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/classnames",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/classnames/LICENSE"
+    "publisher": "Jed Watson"
   },
   "clsx@2.1.1": {
     "licenses": "MIT",
     "repository": "https://github.com/lukeed/clsx",
     "publisher": "Luke Edwards",
     "email": "luke.edwards05@gmail.com",
-    "url": "https://lukeed.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/clsx",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/clsx/license"
+    "url": "https://lukeed.com"
   },
   "color-convert@2.0.1": {
     "licenses": "MIT",
     "repository": "https://github.com/Qix-/color-convert",
     "publisher": "Heather Arthur",
-    "email": "fayearthur@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/color-convert",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/color-convert/LICENSE"
+    "email": "fayearthur@gmail.com"
   },
   "color-name@1.1.4": {
     "licenses": "MIT",
     "repository": "https://github.com/colorjs/color-name",
     "publisher": "DY",
-    "email": "dfcreative@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/color-name",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/color-name/LICENSE"
+    "email": "dfcreative@gmail.com"
   },
   "commander@12.1.0": {
     "licenses": "MIT",
     "repository": "https://github.com/tj/commander.js",
     "publisher": "TJ Holowaychuk",
-    "email": "tj@vision-media.ca",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/commander",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/commander/LICENSE"
+    "email": "tj@vision-media.ca"
   },
-  "cookie@1.1.1": {
+  "cookie-es@3.1.1": {
     "licenses": "MIT",
-    "repository": "https://github.com/jshttp/cookie",
-    "publisher": "Roman Shtylman",
-    "email": "shtylman@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/cookie",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/cookie/LICENSE"
+    "repository": "https://github.com/unjs/cookie-es"
   },
-  "cross-spawn@7.0.6": {
+  "cross-spawn@7.1.2": {
     "licenses": "MIT",
     "repository": "https://github.com/moxystudio/node-cross-spawn",
     "publisher": "André Cruz",
-    "email": "andre@moxy.studio",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/cross-spawn",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/cross-spawn/LICENSE"
+    "email": "andre@moxy.studio"
   },
   "crypto-js@4.2.0": {
     "licenses": "MIT",
     "repository": "https://github.com/brix/crypto-js",
     "publisher": "Evan Vosberg",
-    "url": "http://github.com/evanvosberg",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/crypto-js",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/crypto-js/LICENSE"
+    "url": "http://github.com/evanvosberg"
   },
-  "csstype@3.2.3": {
+  "csstype@3.2.4": {
     "licenses": "MIT",
     "repository": "https://github.com/frenic/csstype",
     "publisher": "Fredrik Nicol",
-    "email": "fredrik.nicol@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/csstype",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/csstype/LICENSE"
+    "email": "fredrik.nicol@gmail.com"
   },
   "debug@4.4.3": {
     "licenses": "MIT",
     "repository": "https://github.com/debug-js/debug",
     "publisher": "Josh Junon",
-    "url": "https://github.com/qix-",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/debug",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/debug/LICENSE"
+    "url": "https://github.com/qix-"
   },
   "define-lazy-prop@2.0.0": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/define-lazy-prop",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/define-lazy-prop",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/define-lazy-prop/license"
+    "url": "sindresorhus.com"
   },
   "dequal@2.0.3": {
     "licenses": "MIT",
     "repository": "https://github.com/lukeed/dequal",
     "publisher": "Luke Edwards",
     "email": "luke.edwards05@gmail.com",
-    "url": "https://lukeed.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/dequal",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/dequal/license"
+    "url": "https://lukeed.com"
   },
   "dom-helpers@5.2.1": {
     "licenses": "MIT",
     "repository": "https://github.com/react-bootstrap/dom-helpers",
     "publisher": "Jason Quense",
-    "email": "monastic.panic@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/dom-helpers",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/dom-helpers/LICENSE"
+    "email": "monastic.panic@gmail.com"
   },
   "elementtree@0.1.7": {
     "licenses": "Apache-2.0",
     "repository": "https://github.com/racker/node-elementtree",
-    "publisher": "Rackspace US, Inc.",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/elementtree",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/elementtree/LICENSE.txt",
-    "noticeFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/elementtree/NOTICE"
+    "publisher": "Rackspace US, Inc."
   },
   "emoji-regex@8.0.0": {
     "licenses": "MIT",
     "repository": "https://github.com/mathiasbynens/emoji-regex",
     "publisher": "Mathias Bynens",
-    "url": "https://mathiasbynens.be/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/emoji-regex",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/emoji-regex/LICENSE-MIT.txt"
+    "url": "https://mathiasbynens.be/"
   },
   "env-paths@2.2.1": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/env-paths",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/env-paths",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/env-paths/license"
+    "url": "sindresorhus.com"
   },
   "fd-slicer@1.1.0": {
     "licenses": "MIT",
     "repository": "https://github.com/andrewrk/node-fd-slicer",
     "publisher": "Andrew Kelley",
-    "email": "superjoe30@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/fd-slicer",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/fd-slicer/LICENSE"
+    "email": "superjoe30@gmail.com"
   },
-  "fs-extra@11.3.4": {
+  "fs-extra@11.4.1": {
     "licenses": "MIT",
     "repository": "https://github.com/jprichardson/node-fs-extra",
     "publisher": "JP Richardson",
-    "email": "jprichardson@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/fs-extra",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/fs-extra/LICENSE"
+    "email": "jprichardson@gmail.com"
   },
   "fs-extra@9.1.0": {
     "licenses": "MIT",
     "repository": "https://github.com/jprichardson/node-fs-extra",
     "publisher": "JP Richardson",
-    "email": "jprichardson@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-fs/node_modules/fs-extra",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@ionic/utils-fs/node_modules/fs-extra/LICENSE"
+    "email": "jprichardson@gmail.com"
   },
-  "glob@13.0.6": {
+  "glob@15.0.10": {
     "licenses": "BlueOak-1.0.0",
     "repository": "https://github.com/isaacs/node-glob",
     "publisher": "Isaac Z. Schlueter",
     "email": "i@izs.me",
-    "url": "https://blog.izs.me/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/glob",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/glob/LICENSE.md"
+    "url": "https://blog.izs.me/"
   },
-  "graceful-fs@4.2.11": {
-    "licenses": "ISC",
-    "repository": "https://github.com/isaacs/node-graceful-fs",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/graceful-fs",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/graceful-fs/LICENSE"
+  "graceful-fs@4.2.12": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/node-graceful-fs"
   },
-  "html-parse-stringify@3.0.1": {
+  "html-parse-stringify@4.0.1": {
     "licenses": "MIT",
-    "repository": "https://github.com/henrikjoreteg/html-parse-stringify",
+    "repository": "https://github.com/i18next/html-parse-stringify",
     "publisher": "Henrik Joreteg",
-    "email": "henrik@joreteg.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/html-parse-stringify",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/html-parse-stringify/README.md"
+    "email": "henrik@joreteg.com"
   },
-  "i18next-browser-languagedetector@8.2.1": {
+  "i18next-browser-languagedetector@8.3.2": {
     "licenses": "MIT",
     "repository": "https://github.com/i18next/i18next-browser-languageDetector",
     "publisher": "Jan Mühlemann",
     "email": "jan.muehlemann@gmail.com",
-    "url": "https://github.com/jamuhl",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/i18next-browser-languagedetector",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/i18next-browser-languagedetector/LICENSE"
+    "url": "https://github.com/jamuhl"
   },
-  "i18next@25.10.10": {
+  "i18next@27.2.16": {
     "licenses": "MIT",
     "repository": "https://github.com/i18next/i18next",
     "publisher": "Jan Mühlemann",
     "email": "jan.muehlemann@gmail.com",
-    "url": "https://github.com/jamuhl",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/i18next",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/i18next/LICENSE"
+    "url": "https://github.com/jamuhl"
   },
   "inherits@2.0.4": {
     "licenses": "ISC",
-    "repository": "https://github.com/isaacs/inherits",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/inherits",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/inherits/LICENSE"
+    "repository": "https://github.com/isaacs/inherits"
   },
   "ini@4.1.3": {
     "licenses": "ISC",
     "repository": "https://github.com/npm/ini",
-    "publisher": "GitHub Inc.",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/ini",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/ini/LICENSE"
+    "publisher": "GitHub Inc."
   },
   "invariant@2.2.4": {
     "licenses": "MIT",
     "repository": "https://github.com/zertosh/invariant",
     "publisher": "Andres Suarez",
-    "email": "zertosh@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/invariant",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/invariant/LICENSE"
+    "email": "zertosh@gmail.com"
   },
   "is-docker@2.2.1": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/is-docker",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "https://sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/is-docker",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/is-docker/license"
+    "url": "https://sindresorhus.com"
   },
   "is-fullwidth-code-point@3.0.0": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/is-fullwidth-code-point",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/is-fullwidth-code-point",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/is-fullwidth-code-point/license"
+    "url": "sindresorhus.com"
   },
   "is-wsl@2.2.0": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/is-wsl",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/is-wsl",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/is-wsl/license"
+    "url": "sindresorhus.com"
   },
   "isexe@2.0.0": {
     "licenses": "ISC",
     "repository": "https://github.com/isaacs/isexe",
     "publisher": "Isaac Z. Schlueter",
     "email": "i@izs.me",
-    "url": "http://blog.izs.me/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/isexe",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/isexe/LICENSE"
+    "url": "http://blog.izs.me/"
   },
   "js-tokens@4.0.0": {
     "licenses": "MIT",
     "repository": "https://github.com/lydell/js-tokens",
-    "publisher": "Simon Lydell",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/js-tokens",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/js-tokens/LICENSE"
+    "publisher": "Simon Lydell"
   },
-  "jsonfile@6.2.0": {
+  "jsonfile@6.2.1": {
     "licenses": "MIT",
     "repository": "https://github.com/jprichardson/node-jsonfile",
     "publisher": "JP Richardson",
-    "email": "jprichardson@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/jsonfile",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/jsonfile/LICENSE"
+    "email": "jprichardson@gmail.com"
   },
   "kleur@3.0.3": {
     "licenses": "MIT",
     "repository": "https://github.com/lukeed/kleur",
     "publisher": "Luke Edwards",
     "email": "luke.edwards05@gmail.com",
-    "url": "lukeed.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/prompts/node_modules/kleur",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/prompts/node_modules/kleur/license"
+    "url": "lukeed.com"
   },
   "kleur@4.1.5": {
     "licenses": "MIT",
     "repository": "https://github.com/lukeed/kleur",
     "publisher": "Luke Edwards",
     "email": "luke.edwards05@gmail.com",
-    "url": "https://lukeed.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/kleur",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/kleur/license"
+    "url": "https://lukeed.com"
   },
-  "local-notes@1.5.0": {
+  "local-notes@1.5.1": {
     "licenses": "UNLICENSED",
-    "private": true,
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/LICENSE"
+    "private": true
   },
   "loose-envify@1.4.0": {
     "licenses": "MIT",
     "repository": "https://github.com/zertosh/loose-envify",
     "publisher": "Andres Suarez",
-    "email": "zertosh@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/loose-envify",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/loose-envify/LICENSE"
+    "email": "zertosh@gmail.com"
   },
-  "lru-cache@11.3.5": {
-    "licenses": "BlueOak-1.0.0",
-    "repository": "https://github.com/isaacs/node-lru-cache",
-    "publisher": "Isaac Z. Schlueter",
-    "email": "i@izs.me",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/lru-cache",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/lru-cache/LICENSE.md"
-  },
-  "minimatch@10.2.5": {
+  "minimatch@11.0.22": {
     "licenses": "BlueOak-1.0.0",
     "repository": "https://github.com/isaacs/minimatch",
     "publisher": "Isaac Z. Schlueter",
     "email": "i@izs.me",
-    "url": "http://blog.izs.me",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/minimatch",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/minimatch/LICENSE.md"
-  },
-  "minipass@7.1.3": {
-    "licenses": "BlueOak-1.0.0",
-    "repository": "https://github.com/isaacs/minipass",
-    "publisher": "Isaac Z. Schlueter",
-    "email": "i@izs.me",
-    "url": "http://blog.izs.me/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/minipass",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/minipass/LICENSE.md"
-  },
-  "minizlib@3.1.0": {
-    "licenses": "MIT",
-    "repository": "https://github.com/isaacs/minizlib",
-    "publisher": "Isaac Z. Schlueter",
-    "email": "i@izs.me",
-    "url": "http://blog.izs.me/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/minizlib",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/minizlib/LICENSE"
+    "url": "http://blog.izs.me"
   },
   "ms@2.1.3": {
     "licenses": "MIT",
-    "repository": "https://github.com/vercel/ms",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/ms",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/ms/license.md"
+    "repository": "https://github.com/vercel/ms"
   },
-  "native-run@2.0.3": {
+  "native-run@2.1.0": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/native-run",
     "publisher": "Ionic Team",
     "email": "hi@ionicframework.com",
-    "url": "https://ionicframework.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/native-run",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/native-run/LICENSE"
+    "url": "https://ionicframework.com"
   },
   "object-assign@4.1.1": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/object-assign",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/object-assign",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/object-assign/license"
+    "url": "sindresorhus.com"
   },
   "open@8.4.2": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/open",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "https://sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/open",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/open/license"
+    "url": "https://sindresorhus.com"
   },
   "package-json-from-dist@1.0.1": {
     "licenses": "BlueOak-1.0.0",
     "repository": "https://github.com/isaacs/package-json-from-dist",
     "publisher": "Isaac Z. Schlueter",
     "email": "i@izs.me",
-    "url": "https://izs.me",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/package-json-from-dist",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/package-json-from-dist/LICENSE.md"
+    "url": "https://izs.me"
   },
   "path-key@3.1.1": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/path-key",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/path-key",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/path-key/license"
+    "url": "sindresorhus.com"
   },
-  "path-scurry@2.0.2": {
+  "path-scurry@4.1.5": {
     "licenses": "BlueOak-1.0.0",
     "repository": "https://github.com/isaacs/path-scurry",
     "publisher": "Isaac Z. Schlueter",
     "email": "i@izs.me",
-    "url": "https://blog.izs.me",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/path-scurry",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/node_modules/path-scurry/LICENSE.md"
+    "url": "https://blog.izs.me"
   },
   "pend@1.2.0": {
     "licenses": "MIT",
     "repository": "https://github.com/andrewrk/node-pend",
     "publisher": "Andrew Kelley",
-    "email": "superjoe30@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/pend",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/pend/LICENSE"
+    "email": "superjoe30@gmail.com"
   },
-  "plist@3.1.0": {
+  "plist@3.1.1": {
     "licenses": "MIT",
     "repository": "https://github.com/TooTallNate/node-plist",
     "publisher": "Nathan Rajlich",
-    "email": "nathan@tootallnate.net",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/plist",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/plist/LICENSE"
+    "email": "nathan@tootallnate.net"
   },
   "prompts@2.4.2": {
     "licenses": "MIT",
     "repository": "https://github.com/terkelg/prompts",
     "publisher": "Terkel Gjervig",
     "email": "terkel@terkel.com",
-    "url": "https://terkel.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/prompts",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/prompts/license"
+    "url": "https://terkel.com"
   },
   "prop-types-extra@1.1.1": {
     "licenses": "MIT",
     "repository": "https://github.com/react-bootstrap/prop-types-extra",
     "publisher": "Matthew L Smith",
-    "email": "mtscout6@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/prop-types-extra",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/prop-types-extra/LICENSE"
+    "email": "mtscout6@gmail.com"
   },
   "prop-types@15.8.1": {
     "licenses": "MIT",
-    "repository": "https://github.com/facebook/prop-types",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/prop-types",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/prop-types/LICENSE"
+    "repository": "https://github.com/facebook/prop-types"
   },
-  "react-aria@3.48.0": {
+  "react-aria@3.54.0": {
     "licenses": "Apache-2.0",
-    "repository": "https://github.com/adobe/react-spectrum",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-aria",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-aria/LICENSE"
+    "repository": "https://github.com/adobe/react-spectrum"
   },
   "react-bootstrap@2.10.10": {
     "licenses": "MIT",
     "repository": "https://github.com/react-bootstrap/react-bootstrap",
     "publisher": "Stephen J. Collings",
-    "email": "stevoland@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-bootstrap",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-bootstrap/LICENSE"
+    "email": "stevoland@gmail.com"
   },
-  "react-dom@19.2.5": {
+  "react-dom@19.3.1": {
     "licenses": "MIT",
-    "repository": "https://github.com/facebook/react",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-dom",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-dom/LICENSE"
+    "repository": "https://github.com/react/react"
   },
-  "react-i18next@16.6.6": {
+  "react-i18next@18.0.4": {
     "licenses": "MIT",
     "repository": "https://github.com/i18next/react-i18next",
     "publisher": "Jan Mühlemann",
     "email": "jan.muehlemann@gmail.com",
-    "url": "https://github.com/jamuhl",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-i18next",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-i18next/LICENSE"
+    "url": "https://github.com/jamuhl"
   },
-  "react-icons@5.6.0": {
+  "react-icons@5.7.0": {
     "licenses": "MIT",
     "repository": "https://github.com/react-icons/react-icons",
-    "publisher": "Goran Gajic",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-icons",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-icons/LICENSE"
+    "publisher": "Goran Gajic"
   },
   "react-is@16.13.1": {
     "licenses": "MIT",
-    "repository": "https://github.com/facebook/react",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/prop-types/node_modules/react-is",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/prop-types/node_modules/react-is/LICENSE"
+    "repository": "https://github.com/facebook/react"
   },
   "react-lifecycles-compat@3.0.4": {
     "licenses": "MIT",
-    "repository": "https://github.com/reactjs/react-lifecycles-compat",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-lifecycles-compat",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-lifecycles-compat/LICENSE.md"
+    "repository": "https://github.com/reactjs/react-lifecycles-compat"
   },
-  "react-router-dom@7.14.1": {
+  "react-router@8.5.5": {
     "licenses": "MIT",
     "repository": "https://github.com/remix-run/react-router",
     "publisher": "Remix Software",
-    "email": "hello@remix.run",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-router-dom",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-router-dom/LICENSE.md"
+    "email": "hello@remix.run"
   },
-  "react-router@7.14.1": {
-    "licenses": "MIT",
-    "repository": "https://github.com/remix-run/react-router",
-    "publisher": "Remix Software",
-    "email": "hello@remix.run",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-router",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-router/LICENSE.md"
-  },
-  "react-stately@3.46.0": {
+  "react-stately@3.52.0": {
     "licenses": "Apache-2.0",
-    "repository": "https://github.com/adobe/react-spectrum",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-stately",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-stately/LICENSE"
+    "repository": "https://github.com/adobe/react-spectrum"
   },
   "react-transition-group@4.4.5": {
     "licenses": "BSD-3-Clause",
-    "repository": "https://github.com/reactjs/react-transition-group",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-transition-group",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react-transition-group/LICENSE"
+    "repository": "https://github.com/reactjs/react-transition-group"
   },
-  "react@19.2.5": {
+  "react@19.3.1": {
     "licenses": "MIT",
-    "repository": "https://github.com/facebook/react",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/react/LICENSE"
+    "repository": "https://github.com/react/react"
   },
   "readable-stream@3.6.2": {
     "licenses": "MIT",
-    "repository": "https://github.com/nodejs/readable-stream",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/readable-stream",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/readable-stream/LICENSE"
+    "repository": "https://github.com/nodejs/readable-stream"
   },
-  "rimraf@6.1.3": {
+  "rimraf@6.1.6": {
     "licenses": "BlueOak-1.0.0",
     "repository": "https://github.com/isaacs/rimraf",
     "publisher": "Isaac Z. Schlueter",
     "email": "i@izs.me",
-    "url": "http://blog.izs.me/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/rimraf/LICENSE.md"
+    "url": "http://blog.izs.me/"
   },
   "safe-buffer@5.2.1": {
     "licenses": "MIT",
     "repository": "https://github.com/feross/safe-buffer",
     "publisher": "Feross Aboukhadijeh",
     "email": "feross@feross.org",
-    "url": "https://feross.org",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/safe-buffer",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/safe-buffer/LICENSE"
+    "url": "https://feross.org"
   },
   "sax@1.1.4": {
     "licenses": "ISC",
     "repository": "https://github.com/isaacs/sax-js",
     "publisher": "Isaac Z. Schlueter",
     "email": "i@izs.me",
-    "url": "http://blog.izs.me/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/sax",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/sax/LICENSE"
+    "url": "http://blog.izs.me/"
   },
-  "scheduler@0.27.0": {
+  "scheduler@0.28.0": {
     "licenses": "MIT",
-    "repository": "https://github.com/facebook/react",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/scheduler",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/scheduler/LICENSE"
+    "repository": "https://github.com/react/react"
   },
-  "semver@7.7.4": {
+  "semver@7.8.6": {
     "licenses": "ISC",
     "repository": "https://github.com/npm/node-semver",
-    "publisher": "GitHub Inc.",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/semver",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/semver/LICENSE"
-  },
-  "set-cookie-parser@2.7.2": {
-    "licenses": "MIT",
-    "repository": "https://github.com/nfriedly/set-cookie-parser",
-    "publisher": "Nathan Friedly",
-    "url": "http://nfriedly.com/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/set-cookie-parser",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/set-cookie-parser/LICENSE"
+    "publisher": "GitHub Inc."
   },
   "shebang-command@2.0.0": {
     "licenses": "MIT",
     "repository": "https://github.com/kevva/shebang-command",
     "publisher": "Kevin Mårtensson",
     "email": "kevinmartensson@gmail.com",
-    "url": "github.com/kevva",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/shebang-command",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/shebang-command/license"
+    "url": "github.com/kevva"
   },
   "shebang-regex@3.0.0": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/shebang-regex",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/shebang-regex",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/shebang-regex/license"
+    "url": "sindresorhus.com"
   },
   "signal-exit@3.0.7": {
     "licenses": "ISC",
     "repository": "https://github.com/tapjs/signal-exit",
     "publisher": "Ben Coe",
-    "email": "ben@npmjs.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/signal-exit",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/signal-exit/LICENSE.txt"
+    "email": "ben@npmjs.com"
+  },
+  "simple-plist@1.3.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/wollardj/simple-plist",
+    "publisher": "Joe Wollard"
   },
   "sisteransi@1.0.5": {
     "licenses": "MIT",
     "repository": "https://github.com/terkelg/sisteransi",
     "publisher": "Terkel Gjervig",
     "email": "terkel@terkel.com",
-    "url": "https://terkel.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/sisteransi",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/sisteransi/license"
+    "url": "https://terkel.com"
   },
   "slice-ansi@4.0.0": {
     "licenses": "MIT",
-    "repository": "https://github.com/chalk/slice-ansi",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/slice-ansi",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/slice-ansi/license"
+    "repository": "https://github.com/chalk/slice-ansi"
   },
   "split2@4.2.0": {
     "licenses": "ISC",
     "repository": "https://github.com/mcollina/split2",
     "publisher": "Matteo Collina",
-    "email": "hello@matteocollina.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/split2",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/split2/LICENSE"
+    "email": "hello@matteocollina.com"
+  },
+  "stream-buffers@2.2.0": {
+    "licenses": "Unlicense",
+    "repository": "https://github.com/samcday/node-stream-buffer",
+    "publisher": "Sam Day",
+    "email": "me@samcday.com.au"
   },
   "string-width@4.2.3": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/string-width",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/string-width",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/string-width/license"
+    "url": "sindresorhus.com"
   },
-  "string_decoder@1.3.0": {
+  "string_decoder@1.4.0": {
     "licenses": "MIT",
-    "repository": "https://github.com/nodejs/string_decoder",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/string_decoder",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/string_decoder/LICENSE"
+    "repository": "https://github.com/nodejs/string_decoder"
   },
   "strip-ansi@6.0.1": {
     "licenses": "MIT",
     "repository": "https://github.com/chalk/strip-ansi",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/strip-ansi",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/strip-ansi/license"
+    "url": "sindresorhus.com"
   },
-  "tar@7.5.13": {
+  "tar@8.2.0": {
     "licenses": "BlueOak-1.0.0",
     "repository": "https://github.com/isaacs/node-tar",
-    "publisher": "Isaac Z. Schlueter",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/tar",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/tar/LICENSE.md"
+    "publisher": "Isaac Z. Schlueter"
   },
   "through2@4.0.2": {
     "licenses": "MIT",
     "repository": "https://github.com/rvagg/through2",
     "publisher": "Rod Vagg",
     "email": "r@va.gg",
-    "url": "https://github.com/rvagg",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/through2",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/through2/LICENSE.md"
+    "url": "https://github.com/rvagg"
   },
   "tree-kill@1.2.2": {
     "licenses": "MIT",
     "repository": "https://github.com/pkrumins/node-tree-kill",
     "publisher": "Peteris Krumins",
     "email": "peteris.krumins@gmail.com",
-    "url": "http://www.catonmat.net",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/tree-kill",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/tree-kill/LICENSE"
+    "url": "http://www.catonmat.net"
   },
-  "tslib@2.8.1": {
+  "tslib@2.9.1": {
     "licenses": "0BSD",
     "repository": "https://github.com/Microsoft/tslib",
-    "publisher": "Microsoft Corp.",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/tslib",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/tslib/LICENSE.txt"
+    "publisher": "Microsoft Corp."
   },
-  "typescript@5.9.3": {
+  "typescript@6.0.3": {
     "licenses": "Apache-2.0",
     "repository": "https://github.com/microsoft/TypeScript",
-    "publisher": "Microsoft Corp.",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/typescript",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/typescript/LICENSE.txt"
+    "publisher": "Microsoft Corp."
   },
   "uncontrollable@7.2.1": {
     "licenses": "MIT",
     "repository": "https://github.com/jquense/uncontrollable",
     "publisher": "Jason Quense",
-    "email": "monastic.panic@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/uncontrollable",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/uncontrollable/LICENSE"
+    "email": "monastic.panic@gmail.com"
   },
   "uncontrollable@8.0.4": {
     "licenses": "MIT",
     "repository": "https://github.com/jquense/uncontrollable",
     "publisher": "Jason Quense",
-    "email": "monastic.panic@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@restart/ui/node_modules/uncontrollable",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/@restart/ui/node_modules/uncontrollable/LICENSE"
+    "email": "monastic.panic@gmail.com"
   },
-  "undici-types@7.19.2": {
+  "undici-types@7.24.6": {
     "licenses": "MIT",
-    "repository": "https://github.com/nodejs/undici",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/undici-types",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/undici-types/LICENSE"
+    "repository": "https://github.com/nodejs/undici"
   },
   "universalify@2.0.1": {
     "licenses": "MIT",
     "repository": "https://github.com/RyanZim/universalify",
     "publisher": "Ryan Zimmerman",
-    "email": "opensrc@ryanzim.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/universalify",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/universalify/LICENSE"
+    "email": "opensrc@ryanzim.com"
   },
   "untildify@4.0.0": {
     "licenses": "MIT",
     "repository": "https://github.com/sindresorhus/untildify",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/untildify",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/untildify/license"
+    "url": "sindresorhus.com"
   },
-  "use-sync-external-store@1.6.0": {
+  "use-sync-external-store@1.7.0": {
     "licenses": "MIT",
-    "repository": "https://github.com/facebook/react",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/use-sync-external-store",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/use-sync-external-store/LICENSE"
+    "repository": "https://github.com/react/react"
   },
   "util-deprecate@1.0.2": {
     "licenses": "MIT",
     "repository": "https://github.com/TooTallNate/util-deprecate",
     "publisher": "Nathan Rajlich",
     "email": "nathan@tootallnate.net",
-    "url": "http://n8.io/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/util-deprecate",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/util-deprecate/LICENSE"
-  },
-  "void-elements@3.1.0": {
-    "licenses": "MIT",
-    "repository": "https://github.com/pugjs/void-elements",
-    "publisher": "hemanth.hm",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/void-elements",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/void-elements/LICENSE"
+    "url": "http://n8.io/"
   },
   "warning@4.0.3": {
     "licenses": "MIT",
     "repository": "https://github.com/BerkeleyTrue/warning",
     "publisher": "Berkeley Martinez",
     "email": "berkeley@berkeleytrue.com",
-    "url": "http://www.berkeleytrue.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/warning",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/warning/LICENSE.md"
+    "url": "http://www.berkeleytrue.com"
   },
   "which@2.0.2": {
     "licenses": "ISC",
     "repository": "https://github.com/isaacs/node-which",
     "publisher": "Isaac Z. Schlueter",
     "email": "i@izs.me",
-    "url": "http://blog.izs.me",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/which",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/which/LICENSE"
+    "url": "http://blog.izs.me"
   },
   "wrap-ansi@7.0.0": {
     "licenses": "MIT",
     "repository": "https://github.com/chalk/wrap-ansi",
     "publisher": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
-    "url": "https://sindresorhus.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/wrap-ansi",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/wrap-ansi/license"
+    "url": "https://sindresorhus.com"
+  },
+  "xcode@4.0.0": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/apache/cordova-node-xcode",
+    "publisher": "Apache Software Foundation"
   },
   "xml2js@0.6.2": {
     "licenses": "MIT",
     "repository": "https://github.com/Leonidas-from-XIV/node-xml2js",
     "publisher": "Marek Kubica",
     "email": "marek@xivilization.net",
-    "url": "https://xivilization.net",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/xml2js",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/xml2js/LICENSE"
+    "url": "https://xivilization.net"
   },
   "xmlbuilder@11.0.1": {
     "licenses": "MIT",
     "repository": "https://github.com/oozcitak/xmlbuilder-js",
     "publisher": "Ozgur Ozcitak",
-    "email": "oozcitak@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/xml2js/node_modules/xmlbuilder",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/xml2js/node_modules/xmlbuilder/LICENSE"
+    "email": "oozcitak@gmail.com"
   },
   "xmlbuilder@15.1.1": {
     "licenses": "MIT",
     "repository": "https://github.com/oozcitak/xmlbuilder-js",
     "publisher": "Ozgur Ozcitak",
-    "email": "oozcitak@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/xmlbuilder",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/xmlbuilder/LICENSE"
-  },
-  "yallist@5.0.0": {
-    "licenses": "BlueOak-1.0.0",
-    "repository": "https://github.com/isaacs/yallist",
-    "publisher": "Isaac Z. Schlueter",
-    "email": "i@izs.me",
-    "url": "http://blog.izs.me/",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/tar/node_modules/yallist",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/tar/node_modules/yallist/LICENSE.md"
+    "email": "oozcitak@gmail.com"
   },
   "yauzl@2.10.0": {
     "licenses": "MIT",
     "repository": "https://github.com/thejoshwolfe/yauzl",
     "publisher": "Josh Wolfe",
-    "email": "thejoshwolfe@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/yauzl",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/Capacitor/Repos/LocalNotes/TypeScript_Capacitor_LocalNotes/node_modules/yauzl/LICENSE"
+    "email": "thejoshwolfe@gmail.com"
   }
 }

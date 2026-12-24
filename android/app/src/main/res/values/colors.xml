@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same colour as the navigation bar of the web app. -->
+    <color name="windowBackground">#161616</color>
+</resources>

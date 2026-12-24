@@ -8,7 +8,7 @@ import {
 import { fireEvent } from "@testing-library/dom";
 import "@testing-library/jest-dom";
 import EncryptionKeyModalContainer from "./container-encryption-modal";
-import { BrowserRouter as Router } from "react-router-dom";
+import { BrowserRouter as Router } from "react-router";
 import * as fingerprintLogic from "../fingerprintLogic";
 import { getPBKDF2_Password } from '../../handleNotes/encryptionEngine';
 

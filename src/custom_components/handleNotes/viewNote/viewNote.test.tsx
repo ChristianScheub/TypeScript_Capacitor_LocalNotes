@@ -3,7 +3,7 @@ import { act } from "react";
 import { render, screen, waitFor } from "@testing-library/react";
 import { fireEvent } from "@testing-library/dom";
 import ViewNoteContainer from "./container-viewNote";
-import { BrowserRouter as Router } from "react-router-dom";
+import { BrowserRouter as Router } from "react-router";
 import { encryptAndStore } from "../encryptionEngine";
 
 const mockEncryptionKey = "some-encryption-key";

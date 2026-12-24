@@ -4,7 +4,7 @@ import Datenschutz from "./modules/legal/datenschutz";
 import Impressum from "./modules/legal/impressum";
 import SettingsContainer from "./custom_components/notNotesRelated/settings/container_settings";
 import EncryptionKeyModalContainer from "./custom_components/notNotesRelated/encryption_modal/container-encryption-modal";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route } from "react-router";
 import NavBarContainer from "./custom_components/notNotesRelated/navBar/container-navBar";
 import ViewNoteContainer from "./custom_components/handleNotes/viewNote/container-viewNote";
 import EditNoteContainer from "./custom_components/handleNotes/editNote/container-editNote";

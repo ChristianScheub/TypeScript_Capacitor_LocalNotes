@@ -2,7 +2,7 @@
 # LocalNotes
 
 Last Changes: 02.2024 <br>
-Last Dependencies update: 04.2026<br>
+Last Dependencies update: 12.2026<br>
 Language: Typescript React Capacitor<br>
 
 With this app, it is possible to securely store notes locally with AES & Triple DES encryption, edit/delete them and search them.
@@ -109,10 +109,13 @@ This project uses GitHub Actions for automated building and deployment:
 For detailed setup instructions including required secrets and deployment configuration, see [GitHub Actions Setup Guide](.github/DEPLOY.md).
 
 Quick deployment:
+
+Raise the `version` in `package.json` (and `package-lock.json`, e.g. with `npm version 1.6.1 --no-git-tag-version`) and merge it into `main`. The workflow `release-on-merge.yml` then creates the tag `v<version>` with a GitHub release and starts the Android and iOS workflows. The Android `versionCode` is derived from the version by `scripts/ciVersion.js` (MAJOR*10000 + MINOR*100 + PATCH).
+
+Pushing a tag manually still works, it has to match the version in `package.json`:
 ```bash
-# Create and push a release tag to trigger deployment
-git tag v1.4.1
-git push origin v1.4.1
+git tag v1.6.1
+git push origin v1.6.1
 ```
 
 Or manually trigger deployment from the Actions tab in GitHub.
@@ -241,50 +244,51 @@ Builds an unpacked Electron application (developer-friendly output). This uses `
 Creates distributable packages for desktop platforms (platform-specific targets like `dmg`, `nsis`, etc.) via `electron-builder`.
 
 Notes
+- Node.js 22.22.2 or newer is required (CI uses Node 24).
 - Dev server: Vite serves on port 5173 by default. If you have a different port configured or a proxy, adjust accordingly.
 - Tests: run `npm test` for Jest. If you prefer Vitest, use the `test:vitest` script, but some tests rely on Jest semantics (e.g. jest.mock hoisting).
-- If you encounter engine or install warnings (EBADENGINE), consider using a stable Node LTS (18.x or 20.x) via nvm.
+- If you encounter engine or install warnings (EBADENGINE), consider using a current Node LTS (24.x) via nvm.
 
-### `./node_modules/.bin/license-checker --json --production --out licenses.json`
-Generate the JSON with the licenses of the NPM packages used. This can then replace the existing license json under modules/legal/usedLibs.
+### `node scripts/generateLicenses.js`
+Generates the JSON with the licenses of the NPM packages used (`src/modules/legal/usedLibs/licenses.json`), without local paths. `npm run build` runs it automatically.
 
 ## Used NPM Modules
 According to the command npm list
 You can see the deeper NPM modules used and which of these are used in the licenses.json.
 
-<br /> ├── @capacitor/android@7.6.2
-<br /> ├── @capacitor/app@7.1.2
-<br /> ├── @capacitor/cli@7.6.2
-<br /> ├── @capacitor/core@7.6.2
-<br /> ├── @capacitor/device@7.0.5
-<br /> ├── @capacitor/filesystem@7.1.8
-<br /> ├── @capacitor/ios@7.6.2
-<br /> ├── @capacitor/share@7.0.4
-<br /> ├── @testing-library/dom@10.4.1
-<br /> ├── @testing-library/jest-dom@6.9.1
-<br /> ├── @testing-library/react@16.3.2
+<br /> ├── @capacitor/android@8.7.2
+<br /> ├── @capacitor/app@8.1.3
+<br /> ├── @capacitor/cli@8.7.2
+<br /> ├── @capacitor/core@8.7.2
+<br /> ├── @capacitor/device@8.0.4
+<br /> ├── @capacitor/filesystem@8.1.7
+<br /> ├── @capacitor/ios@8.7.2
+<br /> ├── @capacitor/share@8.0.4
+<br /> ├── @testing-library/dom@10.4.2
+<br /> ├── @testing-library/jest-dom@8.0.0
+<br /> ├── @testing-library/react@16.3.3
 <br /> ├── @types/crypto-js@4.2.2
 <br /> ├── @types/jest@30.0.0
-<br /> ├── @types/react-dom@19.2.3
-<br /> ├── @types/react@19.2.14
-<br /> ├── @vitejs/plugin-react@5.2.0
-<br /> ├── bootstrap-icons@1.13.1
-<br /> ├── bootstrap@5.3.8
+<br /> ├── @types/node@24.19.5
+<br /> ├── @types/react@19.3.4
+<br /> ├── @types/react-dom@19.3.0
+<br /> ├── @vitejs/plugin-react@6.4.0
+<br /> ├── bootstrap@5.3.9
+<br /> ├── bootstrap-icons@1.13.2
 <br /> ├── capacitor-native-biometric@4.2.2
 <br /> ├── crypto-js@4.2.0
-<br /> ├── i18next-browser-languagedetector@8.2.1
-<br /> ├── i18next@25.10.10
-<br /> ├── jest-environment-jsdom@30.3.0
-<br /> ├── jest@30.3.0
-<br /> ├── jsdom@27.0.1
+<br /> ├── i18next@27.2.16
+<br /> ├── i18next-browser-languagedetector@8.3.2
+<br /> ├── jest@30.5.2
+<br /> ├── jest-environment-jsdom@30.5.2
+<br /> ├── jsdom@31.3.0
 <br /> ├── license-checker@25.0.1
+<br /> ├── react@19.3.1
 <br /> ├── react-bootstrap@2.10.10
-<br /> ├── react-dom@19.2.5
-<br /> ├── react-i18next@16.6.6
-<br /> ├── react-icons@5.6.0
-<br /> ├── react-router-dom@7.14.1
-<br /> ├── react-router@7.14.1
-<br /> ├── react@19.2.5
-<br /> ├── ts-jest@29.4.9
-<br /> ├── typescript@5.9.3
-<br /> └── vite@7.3.2
+<br /> ├── react-dom@19.3.1
+<br /> ├── react-i18next@18.0.4
+<br /> ├── react-icons@5.7.0
+<br /> ├── react-router@8.5.5
+<br /> ├── ts-jest@29.4.15
+<br /> ├── typescript@6.0.3
+<br /> └── vite@8.4.6

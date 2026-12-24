@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate, useParams } from 'react-router-dom';
+import { useNavigate, useParams } from 'react-router';
 import { encryptAndStore, decryptFromStorage } from '../encryptionEngine';
 import EditNoteView from './screen-editNote'; 
 

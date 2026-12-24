@@ -13,6 +13,8 @@
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
         <item name="android:background">@null</item>
+        <!-- The UI is dark: this colour is visible behind the system bars on older WebViews. -->
+        <item name="android:windowBackground">@color/windowBackground</item>
     </style>
 
 

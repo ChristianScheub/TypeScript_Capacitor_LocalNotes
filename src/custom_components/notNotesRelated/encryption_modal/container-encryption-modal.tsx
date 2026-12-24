@@ -1,5 +1,5 @@
 import React, { FormEvent, useRef, useState, useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import EncryptionKeyModalScreen from "./screen-encryption-modal";
 import {
   getPasswordFromFingerprint,

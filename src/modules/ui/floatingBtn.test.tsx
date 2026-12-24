@@ -33,9 +33,7 @@ describe("FloatingBtn Component", () => {
     const icon = getByTestId("icon");
     expect(icon).toBeInTheDocument();
 
-    const buttonStyles = window.getComputedStyle(
-      getByTestId("floating-btnDiv")
-    );
+    const buttonStyles = getByTestId("floating-btnDiv").style;
     expect(buttonStyles.getPropertyValue("position")).toBe("fixed");
     expect(buttonStyles.getPropertyValue("bottom")).toBe("10vw");
     expect(buttonStyles.getPropertyValue("left")).toBe("50%");
@@ -59,9 +57,7 @@ describe("FloatingBtn Component", () => {
     const icon = getByTestId("icon");
     expect(icon).toBeInTheDocument();
 
-    const buttonStyles = window.getComputedStyle(
-      getByTestId("floating-btnDiv")
-    );
+    const buttonStyles = getByTestId("floating-btnDiv").style;
     expect(buttonStyles.getPropertyValue("position")).toBe("fixed");
     expect(buttonStyles.getPropertyValue("bottom")).toBe("10vw");
     expect(buttonStyles.getPropertyValue("transform")).toBe(
@@ -85,9 +81,7 @@ describe("FloatingBtn Component", () => {
     const icon = getByTestId("icon");
     expect(icon).toBeInTheDocument();
 
-    const buttonStyles = window.getComputedStyle(
-      getByTestId("floating-btnDiv")
-    );
+    const buttonStyles = getByTestId("floating-btnDiv").style;
     expect(buttonStyles.getPropertyValue("position")).toBe("fixed");
     expect(buttonStyles.getPropertyValue("bottom")).toBe("10vw");
     expect(buttonStyles.getPropertyValue("transform")).toBe(

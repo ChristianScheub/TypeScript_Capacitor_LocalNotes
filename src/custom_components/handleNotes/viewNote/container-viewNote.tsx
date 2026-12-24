@@ -1,8 +1,8 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import getAllNotes from './getNotes';
 import ViewNoteView from './screen-viewNote';
-import { useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router';
 
 
 interface ViewNoteContainerProps {

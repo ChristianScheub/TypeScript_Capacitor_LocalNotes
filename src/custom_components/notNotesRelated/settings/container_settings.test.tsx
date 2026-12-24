@@ -7,7 +7,7 @@ import {
 } from "@testing-library/react";
 import { fireEvent } from "@testing-library/dom";
 import SettingsContainer from "./container_settings";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter } from "react-router";
 import { encryptAndStore } from "../../handleNotes/encryptionEngine";
 import { NativeBiometric } from "capacitor-native-biometric";
 import * as fingerprintLogic from "../fingerprintLogic";

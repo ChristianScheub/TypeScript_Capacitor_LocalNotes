@@ -6,6 +6,9 @@
     "androidScheme": "https"
   },
   "plugins": {
+    "SystemBars": {
+      "style": "DARK"
+    },
     "Filesystem": {
       "androidPermissions": [
         "READ_EXTERNAL_STORAGE",

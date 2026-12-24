@@ -1,6 +1,6 @@
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import React from "react";
-import { NavigateFunction } from "react-router-dom";
+import { NavigateFunction } from "react-router";
 import { Button } from "react-bootstrap";
 import { useTranslation } from "react-i18next";
 import UsedLibsListContainer from "../../../modules/legal/usedLibs/container_usedLibList";
