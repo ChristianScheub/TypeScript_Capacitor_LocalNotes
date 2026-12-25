@@ -1,10 +1,9 @@
-import { NavigateFunction } from "react-router";
+import { NavigateFunction, useLocation } from "react-router";
 import { NativeBiometric } from "capacitor-native-biometric";
 import SettingsView from "./screen_settings";
 import React, { useState, useEffect } from "react";
 import { availableBiometric } from "../fingerprintLogic";
 import { Filesystem, Directory } from "@capacitor/filesystem";
-import { useLocation } from "react-router";
 import { Share } from "@capacitor/share";
 
 import {
